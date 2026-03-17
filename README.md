@@ -126,6 +126,12 @@ Each prediction includes confidence scores for all three classes.
 - Support for multiple languages
 - Deploy to cloud platform (Heroku, AWS, GCP)
 
+## 🌟 Live Demo
+
+**Try it here**: [Sentiment Analysis Demo](https://www.veed.io/view/26eba393-9afe-4c78-87a8-0a7d7057543b?source=editor&panel=share)
+
+
+
 ## License
 
 This project is open source and available under the MIT License.
